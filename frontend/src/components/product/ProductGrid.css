@@ -1,0 +1,85 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px 14px;
+}
+
+.product-grid__sentinel {
+  height: 1px;
+}
+
+.product-grid__error {
+  text-align: center;
+  color: var(--trust-low);
+  font-size: 13px;
+  padding: 20px 0;
+}
+
+.product-grid__end {
+  text-align: center;
+  color: var(--ink-400);
+  font-size: 12.5px;
+  padding: 28px 0 8px;
+  letter-spacing: 0.01em;
+}
+
+.product-grid__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+}
+
+.product-grid__empty-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.product-grid__empty-sub {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-400);
+}
+
+/* Skeleton card */
+.product-skeleton {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.product-skeleton__media {
+  aspect-ratio: 4 / 5;
+  background: linear-gradient(90deg, #f0f0f2 25%, #f8f8f9 37%, #f0f0f2 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.product-skeleton__line {
+  height: 10px;
+  margin: 10px 12px 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f0f0f2 25%, #f8f8f9 37%, #f0f0f2 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.product-skeleton__line--wide {
+  width: 70%;
+}
+
+.product-skeleton__line--short {
+  width: 40%;
+  margin-bottom: 12px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: 0 0; }
+}

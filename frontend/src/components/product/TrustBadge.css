@@ -1,0 +1,42 @@
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.trust-badge--sm {
+  padding: 3px 6px;
+  font-size: 11px;
+}
+
+.trust-badge--md {
+  padding: 5px 9px;
+  font-size: 13px;
+}
+
+.trust-badge--high {
+  background: #e7f7ee;
+  color: var(--trust-high);
+}
+
+.trust-badge--mid {
+  background: #fff4e0;
+  color: #b5720a;
+}
+
+.trust-badge--low {
+  background: #ffe4ea;
+  color: var(--trust-low);
+}
+
+.trust-badge__grade {
+  opacity: 0.75;
+  border-left: 1px solid currentColor;
+  padding-left: 4px;
+  margin-left: 1px;
+}

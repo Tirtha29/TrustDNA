@@ -1,0 +1,21 @@
+warehouse_id,city,state,latitude,longitude,capacity_units,daily_dispatch_capacity,utilization_percent,zone
+WH001,Bengaluru,Karnataka,12.9716,77.5946,149002,2388,91,North
+WH002,Mumbai,Maharashtra,19.076,72.8777,265022,4901,99,West
+WH003,Delhi,Delhi,28.6139,77.209,85340,1620,87,South
+WH004,Hyderabad,Telangana,17.385,78.4867,57085,10042,96,East
+WH005,Chennai,Tamil Nadu,13.0827,80.2707,51374,1867,91,South
+WH006,Kolkata,West Bengal,22.5726,88.3639,94303,3692,95,West
+WH007,Ahmedabad,Gujarat,23.0225,72.5714,140955,11563,95,East
+WH008,Pune,Maharashtra,18.5204,73.8567,71893,3329,95,South
+WH009,Jaipur,Rajasthan,26.9124,75.7873,159614,10027,95,East
+WH010,Lucknow,Uttar Pradesh,26.8467,80.9462,84052,10591,85,South
+WH011,Bhubaneswar,Odisha,20.2961,85.8245,144201,1670,91,South
+WH012,Guwahati,Assam,26.1445,91.7362,213046,6202,85,East
+WH013,Surat,Gujarat,21.1702,72.8311,198087,10374,92,East
+WH014,Nagpur,Maharashtra,21.1458,79.0882,150356,10912,98,North
+WH015,Kochi,Kerala,9.9312,76.2673,146765,10539,94,West
+WH016,Indore,Madhya Pradesh,22.7196,75.8577,186178,5592,95,East
+WH017,Patna,Bihar,25.5941,85.1376,105940,3852,85,East
+WH018,Visakhapatnam,Andhra Pradesh,17.6868,83.2185,110489,7207,95,North
+WH019,Coimbatore,Tamil Nadu,11.0168,76.9558,258391,6534,85,South
+WH020,Chandigarh,Chandigarh,30.7333,76.7794,74300,1716,93,South

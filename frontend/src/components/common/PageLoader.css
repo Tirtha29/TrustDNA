@@ -1,0 +1,42 @@
+.page-loader {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  background: #ffffff;
+}
+
+.page-loader__mark {
+  display: flex;
+  align-items: baseline;
+  gap: 1px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+}
+
+.page-loader__logo-mark {
+  color: #282c3f;
+}
+
+.page-loader__logo-dna {
+  color: var(--brand-500, #ff2e5b);
+}
+
+.page-loader__bar {
+  width: 160px;
+  height: 3px;
+  border-radius: 2px;
+  background: #f0f0f2;
+  overflow: hidden;
+}
+
+.page-loader__bar-fill {
+  width: 60%;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--brand-500, #ff2e5b);
+}

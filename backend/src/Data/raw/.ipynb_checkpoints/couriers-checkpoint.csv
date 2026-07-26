@@ -1,0 +1,9 @@
+courier_id,courier_name,transport_mode,avg_distance_per_day_km,historical_on_time_rate,damage_rate,rain_sensitivity,daily_capacity,remote_area_support
+CR001,Ekart,Surface,291,0.947,0.079,0.028,5084,High
+CR002,Delhivery,Surface,541,0.958,0.028,0.123,6954,Low
+CR003,Blue Dart,Air,593,0.917,0.038,0.2,1644,Low
+CR004,DTDC,Hybrid,603,0.969,0.062,0.247,4785,High
+CR005,Shadowfax,Air,535,0.898,0.02,0.082,3212,High
+CR006,XpressBees,Hybrid,474,0.98,0.014,0.156,7663,Medium
+CR007,Ecom Express,Air,565,0.941,0.022,0.249,5241,Low
+CR008,India Post,Air,635,0.953,0.021,0.147,7650,High

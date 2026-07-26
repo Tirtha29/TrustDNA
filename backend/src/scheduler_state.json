@@ -1,0 +1,10 @@
+{
+    "products.csv": 35000,
+    "orders.csv": 150000,
+    "order_items.csv": 233104,
+    "reviews.csv": 100000,
+    "review_aspects.csv": 400000,
+    "returns.csv": 19895,
+    "weather.csv": 7300,
+    "sellers.csv": 3000
+}

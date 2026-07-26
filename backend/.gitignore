@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+logs/
+*.log
+
+# os
+.DS_Store
+
+# Keep the data directory tracked but ignore actual CSV drops from the
+# ML pipeline if you don't want them committed. Comment out if you DO
+# want sample CSVs versioned in git.
+src/data/*.csv
+!src/data/.gitkeep
