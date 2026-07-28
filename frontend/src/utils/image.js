@@ -42,6 +42,14 @@ function hashString(str) {
   return hash;
 }
 
+/** Escape characters that are unsafe inside SVG/XML text content. */
+function escapeXml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 /**
  * Build a deterministic gradient placeholder (as a data URI) for a
  * product, seeded from its id/color so the same product always renders
@@ -55,7 +63,9 @@ export function placeholderImage(product) {
     return [`hsl(${hue}, 65%, 55%)`, `hsl(${(hue + 40) % 360}, 70%, 88%)`];
   })();
   const angle = (hashString(seed + 'a') % 90) + 45;
-  const initials = (product?.brand || product?.category || seed).slice(0, 2).toUpperCase();
+  const initials = escapeXml(
+    (product?.brand || product?.category || seed).slice(0, 2).toUpperCase()
+  );
 
   const svg = `
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">

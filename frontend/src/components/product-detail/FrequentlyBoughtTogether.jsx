@@ -6,9 +6,23 @@ import { buildProductTitle, formatPrice } from '../../utils/format.js';
 import { notify } from '../../utils/toast.js';
 import './FrequentlyBoughtTogether.css';
 
-function thumbSrc(product) {
+function thumbSrc(product, errored) {
   const file = product.images && product.images.length ? product.images[0] : null;
-  return file ? resolveImageUrl(file) : placeholderImage(product);
+  return file && !errored ? resolveImageUrl(file) : placeholderImage(product);
+}
+
+/** <img> that swaps itself to the generated placeholder swatch on load failure. */
+function Thumb({ product, className, alt }) {
+  const [errored, setErrored] = useState(false);
+  return (
+    <img
+      src={thumbSrc(product, errored)}
+      alt={alt}
+      className={className}
+      loading="lazy"
+      onError={() => setErrored(true)}
+    />
+  );
 }
 
 function PlusIcon() {
@@ -80,7 +94,7 @@ export default function FrequentlyBoughtTogether({ anchorProduct, companions = [
         <div className="fbt__body">
           <div className="fbt__row">
             <Link to={`/products/${anchorProduct.product_id}`} className="fbt__thumb-wrap" title={buildProductTitle(anchorProduct)}>
-              <img src={thumbSrc(anchorProduct)} alt={buildProductTitle(anchorProduct)} className="fbt__thumb" />
+              <Thumb product={anchorProduct} alt={buildProductTitle(anchorProduct)} className="fbt__thumb" />
               <span className="fbt__thumb-badge">This item</span>
             </Link>
 
@@ -88,7 +102,7 @@ export default function FrequentlyBoughtTogether({ anchorProduct, companions = [
               <span key={p.product_id} className="fbt__pair">
                 <PlusIcon />
                 <Link to={`/products/${p.product_id}`} className="fbt__thumb-wrap" title={buildProductTitle(p)}>
-                  <img src={thumbSrc(p)} alt={buildProductTitle(p)} className="fbt__thumb" />
+                  <Thumb product={p} alt={buildProductTitle(p)} className="fbt__thumb" />
                 </Link>
               </span>
             ))}

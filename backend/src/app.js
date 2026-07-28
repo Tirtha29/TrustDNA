@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+import path from 'node:path';
 import env from './config/env.js';
 import routes from './routes/index.js';
 import requestLogger from './middlewares/requestLogger.js';
@@ -27,6 +28,19 @@ app.get('/', (req, res) => {
     environment: env.NODE_ENV,
   });
 });
+
+// Product photos: filenames come from product_images.csv (e.g.
+// "P00001_1.jpg"). The media/ML pipeline is expected to drop the actual
+// binaries into DATA_DIR/images - once it does, they're served here with
+// zero frontend changes (frontend/src/utils/image.js already builds URLs
+// against this exact path). maxAge caches images client-side for a day.
+app.use(
+  '/images',
+  express.static(path.join(env.DATA_DIR, 'images'), {
+    maxAge: '1d',
+    fallthrough: true,
+  })
+);
 
 app.use('/api', routes);
 

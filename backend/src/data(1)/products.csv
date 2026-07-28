@@ -1,6 +1,0 @@
-id,name,brand,category,price,discountedPrice,rating,imageUrl,trustScore
-1,Classic Slim Fit Shirt,Roadster,men-shirts,1499,899,4.2,https://example.com/img/1.jpg,0.91
-2,Floral Wrap Dress,H&M,women-dresses,2299,1599,4.5,https://example.com/img/2.jpg,0.88
-3,Running Sneakers,Nike,footwear,4999,3999,4.6,https://example.com/img/3.jpg,0.95
-4,Denim Jacket,Levis,men-jackets,3499,2799,4.3,https://example.com/img/4.jpg,0.89
-5,Printed Kurti,Biba,women-ethnic,1299,999,4.1,https://example.com/img/5.jpg,0.84
